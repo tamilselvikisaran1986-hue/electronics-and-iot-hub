@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Arduino & ESP32 Learning</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        header {
+            background: linear-gradient(120deg, #006b82, #101827);
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        h1, h2 { color: #00e5ff; }
+
+        .container {
+            padding: 30px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 22px;
+            margin: 20px 0;
+            border-radius: 12px;
+        }
+
+        button {
+            background: #00e5ff;
+            padding: 13px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        a { text-decoration: none; }
+
+        footer {
+            text-align: center;
+            background: #080f1c;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🤖 Arduino & ESP32</h1>
+    <p>Learn Embedded Systems and Build Amazing Projects</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>1. What is Arduino?</h2>
+        <p>Arduino is an open-source electronics platform used to build interactive projects.</p>
+        <p>It reads input from sensors and controls output devices like LEDs, motors and displays.</p>
+        <p><b>Example:</b> Automatic street light using an LDR sensor.</p>
+    </div>
+
+    <div class="card">
+        <h2>2. What is ESP32?</h2>
+        <p>ESP32 is a microcontroller with built-in Wi-Fi and Bluetooth capabilities.</p>
+        <p>It is widely used in IoT, automation and wireless communication projects.</p>
+        <p><b>Example:</b> Smart home control using a mobile phone.</p>
+    </div>
+
+    <div class="card">
+        <h2>3. Important Components</h2>
+        <ul>
+            <li>Arduino Uno</li>
+            <li>ESP32 Development Board</li>
+            <li>LED and Resistors</li>
+            <li>Ultrasonic Sensor</li>
+            <li>PIR Motion Sensor</li>
+            <li>Temperature Sensor</li>
+            <li>LCD Display</li>
+            <li>Relay Module</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>4. Basic Arduino Program</h2>
+        <p>This program makes an LED blink.</p>
+
+        <pre style="background:#080f1c;padding:15px;color:#00e5ff;border-radius:8px;">
+void setup() {
+  pinMode(13, OUTPUT);
+}
+
+void loop() {
+  digitalWrite(13, HIGH);
+  delay(1000);
+
+  digitalWrite(13, LOW);
+  delay(1000);
+}
+        </pre>
+    </div>
+
+    <div class="card">
+        <h2>5. Project Ideas</h2>
+        <ul>
+            <li>Smart Street Light</li>
+            <li>IoT Weather Monitoring System</li>
+            <li>Smart Home Automation</li>
+            <li>Obstacle Detection Robot</li>
+            <li>Motion Detection Security System</li>
+        </ul>
+    </div>
+
+    <br>
+    <a href="index.html">
+        <button>← Back to Home</button>
+    </a>
+
+</div>
+
+<footer>
+    <p>Electronics & IoT Hub | Learn. Build. Innovate.</p>
+</footer>
+
+</body>
+</html>

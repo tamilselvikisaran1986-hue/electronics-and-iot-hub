@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Electronics & IoT Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            background: #101827;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        nav {
+            background: #080f1c;
+            padding: 20px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        nav h2 { color: #00e5ff; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover { color: #00e5ff; }
+
+        header {
+            background: linear-gradient(120deg, #006b82, #101827);
+            text-align: center;
+            padding: 75px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            color: #00e5ff;
+        }
+
+        .container {
+            padding: 30px;
+            text-align: center;
+        }
+
+        #searchBox {
+            padding: 12px;
+            width: 80%;
+            max-width: 400px;
+            border-radius: 8px;
+            border: none;
+            margin: 20px;
+        }
+
+        .box {
+            background: #1e293b;
+            display: inline-block;
+            width: 250px;
+            margin: 15px;
+            padding: 25px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .box:hover {
+            transform: translateY(-8px);
+            background: #263b55;
+        }
+
+        button {
+            background: #00e5ff;
+            color: #101827;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #080f1c;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <h2>⚡ E&IOT HUB</h2>
+    <a href="#home">Home</a>
+    <a href="#electronics">Electronics</a>
+    <a href="#projects">Projects</a>
+    <a href="#iot">IoT</a>
+</nav>
+
+<header id="home">
+    <h1>Electronics & IoT Hub</h1>
+    <p>Explore the Future of Technology</p>
+    <br>
+    <button onclick="document.getElementById('electronics').scrollIntoView({behavior:'smooth'})">
+        Get Started
+    </button>
+</header>
+
+<div class="container">
+
+    <h1>Explore Our Technology</h1>
+
+    <input type="text" id="searchBox"
+    placeholder="🔍 Search Electronics, Arduino, IoT...">
+
+    <div class="box" id="electronics">
+        <h2>🔌 Electronics</h2>
+        <p>Learn circuits, resistors, capacitors and electronic components.</p>
+        <button onclick="location.href='electronics.html'">Learn More</button>
+    </div>
+
+    <div class="box" id="projects">
+        <h2>🤖 Arduino & ESP32</h2>
+        <p>Discover exciting hardware and embedded system projects.</p>
+        <button onclick="location.href='arduino.html'">Learn More</button>
+    </div>
+
+    <div class="box" id="iot">
+        <h2>🌐 Internet of Things</h2>
+        <p>Explore smart devices, sensors and automation.</p>
+        <button onclick="location.href='iot.html'">Learn More</button>
+    </div>
+
+    <div class="box" id="communication">
+        <h2>📡 Communication</h2>
+        <p>Learn Wi-Fi, Bluetooth, networking and wireless communication.</p>
+        <button onclick="location.href='communication.html'">Learn More</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Electronics & IoT Hub | Learn. Build. Innovate.</p>
+</footer>
+
+<script>
+    const searchBox = document.getElementById("searchBox");
+    const boxes = document.querySelectorAll(".box");
+
+    searchBox.addEventListener("input", function() {
+        let searchText = searchBox.value.toLowerCase();
+
+        boxes.forEach(function(box) {
+            let content = box.innerText.toLowerCase();
+
+            if (content.includes(searchText)) {
+                box.style.display = "inline-block";
+            } else {
+                box.style.display = "none";
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
